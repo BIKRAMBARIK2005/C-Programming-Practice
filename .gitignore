@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.out
+*.tmp
+*.temp
+*~
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
